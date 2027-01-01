@@ -96,7 +96,7 @@ import groovy.transform.Field
         [7:"7 seconds"],[10:"10 seconds"],[15:"15 seconds"],[20:"20 seconds"],[30:"30 seconds"], [45:"45 seconds"],[60:"60 seconds"],
         [99:"99 seconds"]]],
       size: 1],
-   21: [input: [name: "param.22", type: "enum", title: "[22] Ramp rate for physical off",
+   22: [input: [name: "param.22", type: "enum", title: "[22] Ramp rate for physical off",
         options: [[0:"ASAP (default)"],[1:"1 second"],[2:"2 seconds"],[3:"3 seconds"],[4:"4 seconds"],[5:"5 seconds"],
         [7:"7 seconds"],[10:"10 seconds"],[15:"15 seconds"],[20:"20 seconds"],[30:"30 seconds"], [45:"45 seconds"],[60:"60 seconds"],
         [99:"99 seconds"]]],
